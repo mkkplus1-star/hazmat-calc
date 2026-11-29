@@ -138,14 +138,14 @@ select.unit,select.q5{font:inherit;font-size:12.5px;padding:7px 6px;border:1px s
 .total-value b{font-size:34px;line-height:1;color:var(--ink);font-weight:800;letter-spacing:-1px;font-variant-numeric:tabular-nums;margin-right:3px}
 .total-value.over b{color:var(--danger)}
 .total-value.small-amm b{color:var(--warn)}
-.gauge{margin:12px 0 14px}
+.gauge{margin:14px 0 26px}
 .gauge-track{position:relative;height:10px;border-radius:999px;background:#eef2f7;overflow:visible}
 .gauge-fill{position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:linear-gradient(90deg,#5a9bff,#1c5cf0);width:0%;transition:width .25s ease}
 .gauge-fill.over{background:linear-gradient(90deg,#f0755f,#bf2626)}
 .gauge-fill.warn{background:linear-gradient(90deg,#f5c26b,#c98a12)}
 .tick{position:absolute;top:-3px;bottom:-3px;width:1px;background:#c9d6e3}
 .tick i{display:block;width:2px;height:16px;background:#a9bccf;margin-left:-.5px}
-.tick em{position:absolute;top:18px;left:0;transform:translateX(-50%);font-style:normal;font-size:10.5px;color:var(--muted-2)}
+.tick em{position:absolute;top:16px;left:0;transform:translateX(-50%);font-style:normal;font-size:10.5px;color:#7d8fa1}
 .tick-02{left:10%}
 .tick-1{left:50%}
 .verdict{border-radius:12px;padding:12px 13px;font-size:13px;line-height:1.65;border:1px solid;margin-bottom:10px}
