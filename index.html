@@ -230,6 +230,24 @@ gtag('event','affiliate_click',{link_url:h,page_path:location.pathname,link_text
   </div>
 </main>
 
+<section aria-labelledby="guide-sec" style="max-width:980px;margin:0 auto;padding:34px 22px 2px;font-family:inherit">
+  <div style="background:#fff;border:1px solid #e3e9f0;border-radius:16px;padding:26px 24px;line-height:1.78;font-size:14.5px;color:#20303f">
+    <h2 id="guide-sec" style="font-size:19px;margin:0 0 8px;letter-spacing:-.01em;color:#14202e">이용 안내 — 지정수량·혼재기준 계산 방법</h2>
+    <p style="margin:0 0 16px;color:#5b6b7c;font-size:14px">물질과 수량을 넣으면 지정수량 배수, 혼재 가능 여부, 보유공지, 소화설비 적응성을 판정합니다. 위험물안전관리법 시행령 별표 1과 시행규칙 별표 19를 기준으로 계산합니다.</p>
+    <h3 style="font-size:15.5px;margin:20px 0 6px;color:#14202e">계산 원리</h3>
+    <ul style="margin:0 0 10px;padding-left:20px"><li style="margin:3px 0">지정수량 배수 = 저장·취급 수량 ÷ 해당 물질의 지정수량(시행령 별표 1)</li><li style="margin:3px 0">서로 다른 물질은 배수를 각각 구해 합산합니다. 합계가 1을 넘으면 지정수량 이상으로 봅니다.</li><li style="margin:3px 0">혼재 가능 여부는 시행규칙 별표 19의 혼재기준 표로 판정합니다. 같은 칸에 있으면 혼재 가능, 다른 칸이면 불가입니다.</li><li style="margin:3px 0">배수에 따라 별표 4~6의 보유공지 거리와 별표 17의 소화설비 적응성이 달라집니다.</li></ul>
+    <h3 style="font-size:15.5px;margin:20px 0 6px;color:#14202e">사용 순서</h3>
+    <ol style="margin:0 0 10px;padding-left:20px"><li style="margin:3px 0">물질명 또는 CAS 번호로 검색해 목록에 추가합니다.</li><li style="margin:3px 0">수량과 단위(kg·L)를 입력합니다. 여러 물질이면 모두 추가합니다.</li><li style="margin:3px 0">결과에서 총 배수, 혼재 판정, 필요한 보유공지와 소화설비를 확인합니다.</li><li style="margin:3px 0">물질을 바꾸거나 수량을 고치면 결과가 바로 다시 계산됩니다.</li></ol>
+    <h3 style="font-size:15.5px;margin:20px 0 6px;color:#14202e">값을 넣을 때 주의할 점</h3>
+    <p style="margin:0 0 10px">수량은 저장소에 실제로 들어 있는 양을 기준으로 넣습니다. 드럼·탱크에 남은 양이 아니라 저장·취급하는 최대량입니다. 지정수량이 다른 물질을 섞어 놓았다면 합산 배수가 기준이 되므로, 한 물질씩 따로 판정한 결과를 그대로 쓰면 안 됩니다.</p>
+    <h3 style="font-size:15.5px;margin:20px 0 6px;color:#14202e">자주 묻는 질문</h3>
+    <p style="margin:0 0 10px"><b style="color:#14202e">Q. 지정수량과 혼재기준은 무엇이 다른가요?</b><br>A. 지정수량은 "이 양을 넘으면 위험물 저장소 허가 대상"이라는 기준이고, 혼재기준은 "어떤 위험물끼리 같은 곳에 둘 수 있는지"를 정한 표입니다. 두 판정을 같이 봐야 합니다.</p>
+    <p style="margin:0 0 10px"><b style="color:#14202e">Q. 법령이 개정되면 어떻게 되나요?</b><br>A. 시행령 별표 1과 시행규칙 별표 19를 대조해 수치를 반영합니다. 개정 직후에는 반영 전일 수 있으니, 인허가 서류에 쓰기 전 국가법령정보센터 원문과 관할 소방서 확인을 거치세요.</p>
+    <p style="margin:0 0 10px"><b style="color:#14202e">Q. 계산 결과를 그대로 서류에 써도 되나요?</b><br>A. 참고용입니다. 위험물 저장·취급 허가와 완공검사 판단은 관할 소방서가 합니다.</p>
+    <p style="font-size:13px;color:#5b6b7c;border-left:3px solid #e3e9f0;padding-left:12px;margin:14px 0 0">법령 근거: 위험물안전관리법 시행령 별표 1, 시행규칙 별표 4·5·6·11·17·19 (국가법령정보센터 현행 조문 기준). 입력한 값은 브라우저 안에서만 계산되고 서버로 전송되지 않습니다.</p>
+  </div>
+</section>
+
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-links">
@@ -238,6 +256,8 @@ gtag('event','affiliate_click',{link_url:h,page_path:location.pathname,link_text
       <a href="https://blog.naver.com/chemtechnote" target="_blank" rel="noopener">케미테크 노트</a>
       <a href="https://www.law.go.kr/법령/위험물안전관리법시행령" target="_blank" rel="noopener">시행령 별표 1</a>
       <a href="https://www.law.go.kr/법령/위험물안전관리법시행규칙" target="_blank" rel="noopener">시행규칙 별표 19</a>
+      <a href="https://mkkplus1-star.github.io/privacy.html">개인정보처리방침</a>
+      <a href="https://mkkplus1-star.github.io/about.html">사이트 소개·문의</a>
     </div>
     <p>법령 근거: 위험물안전관리법 시행령 [별표 1](개정 2024. 4. 30.), 시행규칙 [별표 4]·[별표 5]·[별표 6]·[별표 11]·[별표 17]·[별표 19] — 국가법령정보센터 현행 조문(시행 2026. 7. 1.) 기준.</p>
     <p>이 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 계산 결과는 참고용이며 법적 판단을 대신하지 않습니다. 입력한 값은 브라우저에만 저장되고 서버로 전송되지 않습니다.</p>
